@@ -5,7 +5,6 @@ import multer from 'multer';
 import Papa from 'papaparse';
 import * as XLSX from 'xlsx';
 import dotenv from 'dotenv';
-import { createServer as createViteServer } from 'vite';
 import { getSampleDatasets, getSampleDatasetById } from './src/engine/sampleDatasets.ts';
 import { applyCleaningOperation, normalizeRowValues, profileDataset } from './src/engine/profiler.ts';
 import { computeEDA } from './src/engine/eda.ts';
@@ -452,6 +451,7 @@ async function startServer() {
   });
 
   if (process.env.NODE_ENV !== 'production') {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
