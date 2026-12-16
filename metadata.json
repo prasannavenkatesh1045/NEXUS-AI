@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI",
+  "description": "Autonomous Data Intelligence & Predictive Decision Platform — Transform Raw Data Into Intelligent Decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
