@@ -3,7 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import multer from 'multer';
 import Papa from 'papaparse';
-import * as XLSX from 'xlsx';
+import * as XLSX from '@e965/xlsx';
 import dotenv from 'dotenv';
 import { getSampleDatasets, getSampleDatasetById } from './src/engine/sampleDatasets.ts';
 import { applyCleaningOperation, normalizeRowValues, profileDataset } from './src/engine/profiler.ts';
